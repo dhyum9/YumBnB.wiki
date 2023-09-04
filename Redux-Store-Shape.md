@@ -1,4 +1,4 @@
-This project utilizes Redux for managing state. The utilized store shape for managing state is as follows:
+This project utilizes Redux for managing state. The utilized store shape for managing state is represented below.
 
 ## Overall Shape: {session, spots, reviews, bookings}
 
