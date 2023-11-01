@@ -72,6 +72,9 @@ store = {
       },
       optionalOrderedList: [],
     },
+    singleBooking: {
+      bookingData,
+    },
   },
 };
 ```
